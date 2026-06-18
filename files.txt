@@ -1,1 +1,38 @@
 hello
+# Create folders
+mkdir exp1
+mkdir exp2
+
+# Go to exp2
+cd exp2
+
+# Initialize git repository
+git init
+
+# Set username and email
+git config --global user.name "sulaksha s26"
+git config --global user.email "sulaksha1dt24cs@dsatm.edu"
+
+# Create a file and add content
+echo "hello git" > file1.txt
+
+# Add file to staging
+git add file1.txt
+
+# Commit changes
+git commit -m "initial commit"
+
+# Add remote repository (replace URL)
+git remote add origin <repository_url>
+
+# Check remote
+git remote -v
+
+# Rename branch to main
+git branch -M main
+
+# Push to GitHub
+git push -u origin main
+
+# Clone repository (separately, outside folder)
+git clone <repository_url>
